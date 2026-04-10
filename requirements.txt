@@ -22,7 +22,7 @@ pymeshlab==2023.12.post3
 pyrender==0.1.45
 pytorch_lightning==2.5.1.post0
 PyYAML==6.0.2
-rembg==2.0.67
+rembg==2.0.75
 rich==13.4.2
 six==1.17.0
 smplx==0.1.28
